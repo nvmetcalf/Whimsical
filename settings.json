@@ -1,0 +1,21 @@
+{
+  "resolution_label": "1600x900",
+  "fullscreen": false,
+  "creature_count": 10,
+  "difficulty": "Normal",
+  "spawn_rate": "Normal",
+  "music_volume": 0.7,
+  "sfx_volume": 0.5,
+  "muted": false,
+  "key_bindings": {
+    "up": "w",
+    "down": "s",
+    "left": "a",
+    "right": "d",
+    "check": "space",
+    "pause": "escape"
+  },
+  "seed": null,
+  "map_height": 1500,
+  "map_width": 2000
+}

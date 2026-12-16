@@ -1,0 +1,9 @@
+# WHIMSICAL FOREST - Python dependencies
+#
+# Install with:  python -m pip install -r requirements.txt
+#
+# The game is developed and tested on Python 3.15. Every sprite, music track and
+# sound effect is generated in code at first run, so there are no binary asset
+# downloads and no optional extras to remember.
+pygame-ce==2.5.8
+numpy==2.5.4

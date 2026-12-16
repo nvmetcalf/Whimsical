@@ -1,0 +1,39 @@
+I am needing to create a game using pygame. It should be located in Z:\Projects\Whimsical . 
+
+There is already a start there. Analyze it and plan appropriately. You may plan for more files to be created so long as they are well documented.
+
+You will need to design a way generate all sprites with animations for movement and interactions that are needed. 
+You will need to design a way to generate all sounds and effects as well.
+
+The game should start with a menu that allows the user to select new game, options, or quit. 
+Quit should close the game. 
+Options should open a menu that allows the user to change resolution, key bindings for movement,
+ and number of creatures to find. There should be slider to allow the user to change the volume of music and sound effects.
+
+New game should place the player sprite into the middle of a forest that is whimsical. 
+The forest needs to have trees, roads, bridges, rivers, and boulders. 
+Randomly, whimsical mythological creatures should be able to be found inside trees, 
+under boulders, under bridges, and in rivers. The player should get a notification 
+that something is in the object. 
+Should the player press the space bar, the player character sprite should check the 
+object next to the player and see if there is a whimsical creature. 
+If there is a whimsical creature there, it should jump out and scamper away across 
+the screen and a +1 should appear above the players head. Once the player finds 10, or
+ the configurable number of creatures, they win and will be met with fanfare saying 
+congratulations they found all the creatures. If the player pushes the escape key, 
+a menu should appear that has continue, options, and exit. Exit closes the game. 
+Options opens the options menu an returns to the game once it closes, and continue 
+should return to the game.
+
+When a creature is found, a happy alert sound should play as well.
+
+All menu buttons should play a mellow click sound and change color to indicate that the mouse is hovering over the button. When the mouse leaves the button, it should change to its default state.
+
+The main screen whimsical music should be mellow and entertaining and be on at least a 60 second loops of unique music.
+The gameplay music should be soothing and encourage exploration and also be at least 60 seconds long and not sound harsh or retative.
+
+The screen should always stay centered on the player sprite as the screen scrolls around the randomly generated map.
+
+The testing for the game should allow for edge case catching and predicable error handling and logging.
+
+Use liberal division of systems and sub systems to efficiently allow micro planning and coding agents to complete coding.
